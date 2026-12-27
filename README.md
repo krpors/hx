@@ -1,3 +1,7 @@
+# WARNING: ARCHIVED
+
+Any development I do on this particular repository will be done on [Codeberg](https://codeberg.org/krpors/hx) instead.
+
 # hx
 
 A hex editor using plain C + POSIX libs. The project's code
